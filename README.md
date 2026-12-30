@@ -40,7 +40,7 @@ medical-report-analyser/
 Clone the repository and navigate to the project directory:
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/shouryasark-commits/medical-report-analyser.git>
 cd medical-report-analyser
 ```
 
